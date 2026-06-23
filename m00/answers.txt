@@ -1,0 +1,4 @@
+conda list
+conda search numpy --info
+conda remove numpy
+conda list --export > requirements.txt
